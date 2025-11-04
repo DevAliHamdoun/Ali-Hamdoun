@@ -1,0 +1,303 @@
+.background {
+  background-color: #e4f9f5;
+}
+
+#header .top-container {
+  position: relative;
+}
+
+.cloud1 {
+  position: absolute;
+  right: 200pt;
+  margin-top: 50pt;
+}
+
+.cloud2 {
+  position: absolute;
+  left: 175pt;
+  margin-top: 50pt;
+}
+
+.mountain {
+  display: block;
+  margin: 50pt auto 0;
+}
+
+#header > div > h1 {
+  text-align: center;
+  font-family: Sacramento, cursive;
+  font-size: 55px;
+  font-weight: bold;
+  color: #66bfbf;
+  padding-top: 135pt;
+}
+
+#header > div > h2 {
+  text-align: center;
+  font-family: Montserrat, sans-serif;
+  font-size: 25px;
+  color: #66bfbf;
+  margin-top: 30pt;
+}
+
+span {
+  text-decoration: underline;
+}
+
+#introduction > div > img {
+  height: 200px;
+  border-radius: 50%;
+  display: block;
+  margin: 80pt auto 0;
+}
+
+#introduction > div > h2 {
+  color: #66bfbf;
+  text-align: center;
+  font-family: Montserrat, sans-serif;
+  margin-top: 35pt;
+  font-size: 45px;
+}
+
+#introduction > div > p {
+  text-align: center;
+  display: block;
+  font-size: 20px;
+  margin-top: 20pt;
+}
+
+hr {
+  margin: 80pt auto 80pt;
+  width: 30%;
+  border: 0;
+  border-top: 3px dashed;
+  border-radius: 50%;
+}
+
+#skills h2 {
+  text-align: center;
+  color: #66bfbf;
+  font-family: Montserrat, sans-serif;
+  font-size: 45px;
+  margin-bottom: 40pt;
+}
+
+.third-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  column-gap: 24px;
+  row-gap: 32px;
+  align-items: center;
+}
+
+.third-container .image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.third-container h3 {
+  margin: 0 0 20px 0;
+  color: #66bfbf;
+  font-family: Montserrat, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.third-container p {
+  margin: 0;
+  font-size: 20px;
+}
+
+#ContactMe > div > h2{
+    text-align: center;
+    text-align: center;
+    color: #66bfbf;
+    font-family: Montserrat, sans-serif;
+    font-size: 45px;
+    margin-bottom: 40pt;
+}
+
+#ContactMe > div > p{
+    display: block;
+    width: 40%;
+    margin: 0 auto
+}
+#ContactMe > div > p.firstmessage{
+    font-size: 20px;
+    text-align: center;
+    color: #66bfbf;
+    font-weight: bolder;
+}
+
+#ContactMe > div > p.secondmessage{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 30pt;
+    margin-bottom: 30pt;
+}
+
+#ContactMe .fourth-container{
+    text-align: center;
+}
+
+#ContactMe .btn{
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 9999px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 150ms ease-in-out;
+    border: 2px solid #66bfbf;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    margin-top: 16pt;
+    margin-right: 8pt;
+    margin-bottom: 80pt;
+}
+
+#ContactMe .button1{
+    background-color: #66bfbf;
+    color: #ffffff;
+}
+
+#ContactMe .button1:hover{
+    background-color: #58a9a9;
+    border-color: #58a9a9;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+#ContactMe .button2{
+    background-color: transparent;
+    color: #66bfbf;
+}
+
+#ContactMe .button2:hover{
+    background-color: #66bfbf;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+#footer .nav .ms-3 a img,
+#footer .nav .ms-3 a svg {
+  height: 24px;
+  width: 24px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 992px) {
+  #header > div > h1 {
+    font-size: 42px;
+    padding-top: 90pt;
+  }
+  #header > div > h2 {
+    font-size: 22px;
+  }
+  #skills h2 {
+    font-size: 36px;
+    margin-bottom: 28pt;
+  }
+  hr {
+    width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .cloud1,
+  .cloud2 {
+    display: none;
+  }
+  .mountain {
+    margin: 30pt auto 0;
+  }
+  #header > div > h1 {
+    font-size: 36px;
+    padding-top: 70pt;
+  }
+  #header > div > h2 {
+    font-size: 20px;
+    margin-top: 16pt;
+  }
+
+  #introduction > div > img {
+    height: 150px;
+    margin: 50pt auto 0;
+  }
+  #introduction > div > h2 {
+    font-size: 34px;
+    margin-top: 22pt;
+  }
+  #introduction > div > p {
+    font-size: 18px;
+    margin-top: 16pt;
+    padding: 0 12px;
+  }
+
+  .third-container {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+  }
+
+  .third-container > .web-dev,
+  .third-container > .web-des,
+  .third-container > .translation {
+    text-align: center;
+  }
+  .third-container h3 {
+    margin: 8px 0 8px 0;
+    font-size: 18px;
+  }
+  .third-container p {
+    font-size: 18px;
+  }
+
+  #ContactMe > div > p {
+    width: 90%;
+  }
+  #ContactMe > div > p.secondmessage {
+    margin-top: 20pt;
+    margin-bottom: 24pt;
+  }
+
+  #ContactMe .btn {
+    margin-right: 6pt;
+    margin-left: 6pt;
+  }
+
+  #footer .nav .ms-3 a img,
+  #footer .nav .ms-3 a svg {
+    height: 28px;
+    width: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  #header > div > h1 {
+    font-size: 30px;
+    padding-top: 60pt;
+  }
+  #header > div > h2 {
+    font-size: 18px;
+  }
+  #skills h2 {
+    font-size: 28px;
+  }
+  hr {
+    width: 65%;
+  }
+  #ContactMe .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
